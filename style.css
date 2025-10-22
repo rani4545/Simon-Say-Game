@@ -1,0 +1,69 @@
+body {
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  background: linear-gradient(to right, #74ebd5, #ACB6E5);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  color: #333;
+  font-size: 2rem;
+}
+
+#gameContainer {
+  display: grid;
+  grid-template-columns: repeat(2, 150px);
+  grid-template-rows: repeat(2, 150px);
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.btn {
+  width: 150px;
+  height: 150px;
+  border-radius: 20px;
+  border: 5px solid #fff;
+  cursor: pointer;
+  opacity: 0.8;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+.green { background-color: #2ecc71; }
+.red { background-color: #e74c3c; }
+.yellow { background-color: #f1c40f; }
+.blue { background-color: #3498db; }
+
+.flash {
+  opacity: 1;
+  transform: scale(1.05);
+  box-shadow: 0 0 20px white;
+}
+
+#startBtn {
+  background-color: #333;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  margin-top: 30px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+#startBtn:hover {
+  background-color: #555;
+}
+
+#levelTitle {
+  margin-top: 10px;
+  color: #222;
+  font-weight: 600;
+}
